@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Our Center - Aptech</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f0f4f8;
+    padding-top: 75px;
+}
+
+/* Fixed Navbar */
+
+nav {
+    background: #123c69;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ffcc00;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav ul li a:hover {
+    color: #ffcc00;
+}
+
+/* Heading */
+
+.heading {
+    background: linear-gradient(135deg, #123c69, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.heading h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.heading p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Intro */
+
+.intro {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.intro h2 {
+    color: #123c69;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    color: #333;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 950px;
+    margin: auto;
+}
+
+/* Gallery */
+
+.gallery-section {
+    padding: 50px 8%;
+}
+
+.gallery-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.gallery-heading h2 {
+    color: #123c69;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.gallery-heading p {
+    color: #333;
+    line-height: 1.8;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 40px 8%;
+}
+
+.gallery-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.gallery-card:hover {
+    transform: translateY(-8px);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-card h3 {
+    color: #123c69;
+    font-size: 21px;
+    padding: 15px 15px 5px;
+}
+
+.gallery-card p {
+    color: #222;
+    font-size: 14px;
+    line-height: 1.8;
+    padding: 5px 15px 20px;
+}
+
+/* Mission */
+
+.mission {
+    background: white;
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.mission h2 {
+    color: #123c69;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.mission p {
+    color: #333;
+    line-height: 1.9;
+    max-width: 850px;
+    margin: auto;
+}
+
+/* Footer */
+
+footer {
+    background: #123c69;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Responsive Design */
+
+@media(max-width: 800px) {
+
+    body {
+        padding-top: 125px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 10px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width: 550px) {
+
+    body {
+        padding-top: 155px;
+    }
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .heading h1 {
+        font-size: 28px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+    <div class="logo">
+        Aptech Center
+    </div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="center.html">Center</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="teachers.html">Teachers</a></li>
+        <li><a href="student.html">Students</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="registration.html">Registration</a></li>
+        
+    </ul>
+
+</nav>
+
+<!-- Heading -->
+
+<div class="heading">
+
+    <h1>About Our Center</h1>
+
+    <p>
+        Building Knowledge, Improving Skills and Creating Bright Futures.
+    </p>
+
+</div>
+
+<!-- Intro -->
+
+<section class="intro">
+
+    <h2>Welcome To Aptech Center</h2>
+
+    <p>
+        We are dedicated to providing
+        quality computer education and practical learning to students.
+        Our aim is to help students develop computer knowledge,
+        technical skills and confidence. We provide a friendly
+        learning environment where students can learn new things,
+        improve their abilities and prepare for future opportunities.
+    </p>
+
+</section>
+
+<!-- Gallery -->
+
+<div class="gallery-container">
+
+    <div class="gallery-card">
+
+        <img src="./image/new center.jpeg" alt="Classroom">
+
+        <h3>Aptech Center</h3>
+
+        <p>
+            Welcome to Aptech Center.
+        </p>
+
+    </div>
+
+    <div class="gallery-card">
+
+        <img src="./image/about.jpeg" alt="Computer Lab">
+
+        <h3>Our Learning Environment</h3>
+
+        <p>
+            Take a look at our classrooms,
+            teachers and student learning.
+        </p>
+
+    </div>
+
+    <div class="gallery-card">
+
+        <img src="./image/about1.jpeg" alt="Students">
+
+        <h3>Student Learning</h3>
+
+        <p>
+            Students learn different computer
+            skills and work together to improve
+            their knowledge and confidence.
+        </p>
+
+    </div>
+
+    <div class="gallery-card">
+
+        <img src="./image/about4.jpeg" alt="Practical Class">
+
+        <h3>Practical Classes</h3>
+
+        <p>
+            We focus on practical learning so
+            students can understand topics
+            through real activities.
+        </p>
+
+    </div>
+
+    <div class="gallery-card">
+
+        <img src="./image/about3.jpeg" alt="Teacher">
+
+        <h3>Expert Teachers</h3>
+
+        <p>
+            Our teachers guide students and
+            help them understand every topic
+            in a simple and easy way.
+        </p>
+
+    </div>
+
+    <div class="gallery-card">
+
+        <img src="./image/about6.jpeg" alt="Training">
+
+        <h3>Our Mission</h3>
+
+        <p>
+            Our mission is to provide quality education,
+            practical computer knowledge and skill development.
+            We want every student to become confident,
+            knowledgeable and ready for future opportunities.
+            We believe in learning, practicing and growing together.
+        </p>
+
+    </div>
+
+</div>
+
+<!-- Footer -->
+
+<footer>
+
+    <p>© 2026 Aptech Center | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>

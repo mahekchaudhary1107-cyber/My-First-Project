@@ -1,0 +1,709 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Students - Aptech Center</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f0f4f8;
+            padding-top: 75px;
+        }
+
+        /* Fixed Navbar */
+
+        nav {
+            background-color: #123c69;
+            color: white;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #ffcc00;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffcc00;
+        }
+
+        /* Heading */
+
+        .heading {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(135deg, #123c69, #2563eb);
+            color: white;
+        }
+
+        .heading h1 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .heading p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        /* Intro */
+
+        .intro {
+            text-align: center;
+            padding: 40px 10%;
+        }
+
+        .intro h2 {
+            color: #123c69;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .intro p {
+            color: #333;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        /* Student Heading */
+
+        .student-heading {
+            text-align: center;
+            color: #123c69;
+            font-size: 30px;
+            margin: 15px 0 30px;
+        }
+
+        /* Students */
+
+        .students {
+            padding: 10px 8% 50px;
+        }
+
+        .student-card {
+            background-color: white;
+            margin-bottom: 30px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 25px;
+
+            transition: 0.3s;
+        }
+
+        .student-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.20);
+        }
+
+        .student-card img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 3px solid #e0e8f0;
+        }
+
+        .student-info {
+            padding: 10px;
+        }
+
+        .student-info h3 {
+            color: #123c69;
+            font-size: 27px;
+            margin-bottom: 18px;
+        }
+
+        .student-info p {
+            color: #222;
+            font-size: 17px;
+            margin-bottom: 14px;
+            line-height: 1.5;
+        }
+
+        .student-info b {
+            color: #000;
+        }
+
+        /* Feedback */
+
+        .feedback {
+            grid-column: 1 / -1;
+            background-color: #eaf0f7;
+            padding: 22px;
+            border-left: 5px solid #123c69;
+            border-radius: 8px;
+        }
+
+        .feedback h4 {
+            color: #000;
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .feedback p {
+            color: #000;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #123c69;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        /* Responsive Design */
+
+        @media(max-width: 800px) {
+
+            body {
+                padding-top: 125px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px 10px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav ul li a {
+                font-size: 13px;
+            }
+
+            .student-card {
+                grid-template-columns: 200px 1fr;
+            }
+
+        }
+
+        @media(max-width: 600px) {
+
+            body {
+                padding-top: 155px;
+            }
+
+            .student-card {
+                grid-template-columns: 1fr;
+            }
+
+            .student-card img {
+                height: 280px;
+            }
+
+            .feedback {
+                grid-column: 1;
+            }
+
+            .heading h1 {
+                font-size: 28px;
+            }
+
+            .intro {
+                padding: 30px 6%;
+            }
+
+            .students {
+                padding: 10px 5% 40px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo">
+            Aptech Center
+        </div>
+
+        <ul>
+
+            <li><a href="index.html">Home</a></li>
+            <li><a href="center.html">Center</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="teachers.html">Teachers</a></li>
+            <li><a href="student.html">Students</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="registration.html">Registration</a></li>
+            
+        </ul>
+
+    </nav>
+
+    <!-- Heading -->
+
+    <section class="heading">
+
+        <h1>Our Successful Students</h1>
+
+        <p>
+            Meet Our Students and Read Their Learning Experiences
+        </p>
+
+    </section>
+
+    <!-- Intro -->
+
+    <section class="intro">
+
+        <h2>Our Students, Our Pride</h2>
+
+        <p>
+            Our students are the pride of Aptech Center.
+            We provide quality education, practical knowledge
+            and skill development opportunities.
+            Here you can know about our students, their
+            qualifications, courses and their experiences
+            at our center. We always encourage students
+            to learn new skills and achieve their goals.
+        </p>
+
+    </section>
+
+    <h2 class="student-heading">
+        Meet Our Students
+    </h2>
+
+    <!-- Students List -->
+
+    <div class="students">
+
+        <!-- Student 1 -->
+
+        <div class="student-card">
+            <img src="./image/puja.jpeg" alt="Student 1">
+
+            <div class="student-info">
+                <h3>Puja Kumari</h3>
+                <p><b>Qualification:</b> BA, MA, NTT</p>
+                <p><b>Course:</b> RS-CIT, Web Development, Tally</p>
+                <p><b>Skills:</b> MS Word, Excel, PowerPoint</p>
+                <p><b>Learning Experience:</b> Very Good</p>
+            </div>
+
+            <div class="feedback">
+                <h4>Student Feedback</h4>
+                <p>
+                    My experience at Aptech Center was very good.
+                    Teachers explain every topic in an easy way.
+                    I learned many new computer skills and gained
+                    practical knowledge.
+                </p>
+            </div>
+        </div>
+
+        <!-- Student 2 -->
+
+        <div class="student-card">
+            <img src="./image/manish.jpeg" alt="Student 2">
+
+            <div class="student-info">
+                <h3>Manish Faujdar</h3>
+                <p><b>Qualification:</b> BA, BSTC</p>
+                <p><b>Course:</b> O Level, AI</p>
+                <p><b>Skills:</b> HTML, CSS, JavaScript</p>
+                <p><b>Learning Experience:</b> Excellent</p>
+            </div>
+
+            <div class="feedback">
+                <h4>Student Feedback</h4>
+                <p>
+                    Aptech Center helped me improve my computer
+                    knowledge and technical skills. Teachers are
+                    very supportive and explain everything with
+                    practical examples.
+                </p>
+            </div>
+        </div>
+
+        <!-- Student 3 -->
+
+        <div class="student-card">
+            <img src="./image/anshul.jpeg" alt="Student 3">
+
+            <div class="student-info">
+                <h3>Anshul Sharma</h3>
+                <p><b>Qualification:</b> BA</p>
+                <p><b>Course:</b> RS-CIT, O Level</p>
+                <p><b>Skills:</b> Computer Basics, Internet, HTML, JavaScript</p>
+                <p><b>Learning Experience:</b> Very Good</p>
+            </div>
+
+            <div class="feedback">
+                <h4>Student Feedback</h4>
+                <p>
+                    I learned many useful things at Aptech Center.
+                    My computer knowledge and confidence have
+                    improved. Teachers are friendly and helpful.
+                </p>
+            </div>
+        </div>
+
+        <!-- Student 4 -->
+
+        <div class="student-card">
+            <img src="./image/parth.jpeg" alt="Student 4">
+
+            <div class="student-info">
+                <h3>Parth Dagur</h3>
+                <p><b>Qualification:</b> BSC</p>
+                <p><b>Course:</b> O Level, RS-CIT</p>
+                <p><b>Skills:</b> MS Office, HTML, JAVASCRIPT</p>
+                <p><b>Learning Experience:</b> Excellent</p>
+            </div>
+
+            <div class="feedback">
+                <h4>Student Feedback</h4>
+                <p>
+                    The teaching method is excellent. I learned
+                    computer applications and practical skills.
+                    I am happy with my learning experience.
+                </p>
+            </div>
+        </div>
+
+        <!-- Student 5 -->
+
+        <div class="student-card">
+            <img src="./image/ankit.jpeg" alt="Student 5">
+
+            <div class="student-info">
+                <h3>Ankit Saini</h3>
+                <p><b>Qualification:</b> BA</p>
+                <p><b>Course:</b> O Level</p>
+                <p><b>Skills:</b> Internet</p>
+                <p><b>Learning Experience:</b> Very Good</p>
+            </div>
+
+            <div class="feedback">
+                <h4>Student Feedback</h4>
+                <p>
+                    My experience is wonderful. The teachers
+                    provide good guidance and help me understand
+                    every topic easily.
+                </p>
+            </div>
+        </div>
+
+        <!-- Student 6 -->
+
+        <div class="student-card">
+            <img src="./image/yuvraj.jpeg" alt="Student 6">
+
+            <div class="student-info">
+                <h3>Yuvraj Singh</h3>
+                <p><b>Qualification:</b> BCA</p>
+                <p><b>Course:</b> RS-CIT, Tally, Advance Excel, O Level</p>
+                <p><b>Skills:</b> HTML, JAVASCRIPT</p>
+                <p><b>Learning Experience:</b> Excellent</p>
+            </div>
+
+            <div class="feedback">
+                <h4>Student Feedback</h4>
+                <p>
+                    Aptech Center provides a friendly learning
+                    environment. I have improved my computer
+                    knowledge and practical skills.
+                </p>
+            </div>
+        </div>
+
+        <!-- Student 7 -->
+
+        <div class="student-card">
+            <img src="./image/mahek.jpeg" alt="Student 7">
+
+            <div class="student-info">
+                <h3>Mahek Choudhary</h3>
+                <p><b>Qualification:</b> BCA</p>
+                <p><b>Course:</b> BCA</p>
+                <p><b>Skills:</b> HTML, CSS</p>
+                <p><b>Learning Experience:</b> Excellent</p>
+            </div>
+
+            <div class="feedback">
+                <h4>Student Feedback</h4>
+                <p>
+                    I learned website designing from basic to
+                    advanced topics. Teachers explain practical
+                    work very clearly.
+                </p>
+            </div>
+        </div>
+
+        <!-- Student 8 -->
+
+        <div class="student-card">
+            <img src="./image/sadhna.jpeg" alt="Student 8">
+
+            <div class="student-info">
+                <h3>Sadhna Kumari</h3>
+                <p><b>Qualification:</b> BA</p>
+                <p><b>Course:</b> Digital Marketing</p>
+                <p><b>Skills:</b> Internet</p>
+                <p><b>Learning Experience:</b> Very Good</p>
+            </div>
+
+            <div class="feedback">
+                <h4>Student Feedback</h4>
+                <p>
+                    I am happy to learn at Aptech Center.
+                    The teachers are helpful and the classes
+                    are easy to understand.
+                </p>
+            </div>
+        </div>
+
+        <!-- Student 9 -->
+
+        <div class="student-card">
+            <img src="./image/shivam.jpeg" alt="Student 9">
+
+            <div class="student-info">
+                <h3>Shivam Singh</h3>
+                <p><b>Qualification:</b> BA</p>
+                <p><b>Course:</b> Digital Marketing, RS-CIT, AI</p>
+                <p><b>Skills:</b> Online Marketing of Goods and Services</p>
+                <p><b>Learning Experience:</b> Excellent</p>
+            </div>
+
+            <div class="feedback">
+                <h4>Student Feedback</h4>
+                <p>
+                    The course helped me understand accounting
+                    and computer applications. I gained useful
+                    practical knowledge.
+                </p>
+            </div>
+        </div>
+
+        <!-- Student 10 -->
+
+        <div class="student-card">
+            <img src="./image/saloni.jpeg" alt="Student 10">
+
+            <div class="student-info">
+                <h3>Saloni</h3>
+                <p><b>Qualification:</b> BA</p>
+                <p><b>Course:</b> RS-CIT</p>
+                <p><b>Skills:</b> MS Office, PowerPoint</p>
+                <p><b>Learning Experience:</b> Very Good</p>
+            </div>
+
+            <div class="feedback">
+                <h4>Student Feedback</h4>
+                <p>
+                    The center provides good education and
+                    practical training. I have learned many
+                    new things here.
+                </p>
+            </div>
+        </div>
+
+        <!-- Student 11 -->
+
+        <div class="student-card">
+            <img src="./image/prachi.jpeg" alt="Student 11">
+
+            <div class="student-info">
+                <h3>Prachi</h3>
+                <p><b>Qualification:</b> BSC</p>
+                <p><b>Course:</b> RS-CIT</p>
+                <p><b>Skills:</b> Excel</p>
+                <p><b>Learning Experience:</b> Excellent</p>
+            </div>
+
+            <div class="feedback">
+                <h4>Student Feedback</h4>
+                <p>
+                    I really enjoyed learning web designing.
+                    Practical classes helped me understand
+                    coding better.
+                </p>
+            </div>
+        </div>
+
+        <!-- Student 12 -->
+
+        <div class="student-card">
+            <img src="./image/hardika.jpeg" alt="Student 12">
+
+            <div class="student-info">
+                <h3>Hardika</h3>
+                <p><b>Qualification:</b> BA</p>
+                <p><b>Course:</b> RS-CIT</p>
+                <p><b>Skills:</b> Computer Basics, Excel</p>
+                <p><b>Learning Experience:</b> Very Good</p>
+            </div>
+
+            <div class="feedback">
+                <h4>Student Feedback</h4>
+                <p>
+                    Teachers are very supportive. I improved
+                    my computer knowledge and learned how to
+                    use different applications.
+                </p>
+            </div>
+        </div>
+
+        <!-- Student 13 -->
+
+        <div class="student-card">
+            <img src="./image/harsh new.jpg" alt="Student 13">
+
+            <div class="student-info">
+                <h3>Harsh Faujdar</h3>
+                <p><b>Qualification:</b> BA</p>
+                <p><b>Course:</b> RS-CIT</p>
+                <p><b>Skills:</b> MS Office</p>
+                <p><b>Learning Experience:</b> Excellent</p>
+            </div>
+
+            <div class="feedback">
+                <h4>Student Feedback</h4>
+                <p>
+                    The learning environment is excellent.
+                    I gained confidence and improved my
+                    computer skills through regular practice.
+                </p>
+            </div>
+        </div>
+
+        <!-- Student 14 -->
+
+        <div class="student-card">
+            <img src="./image/Chaitanya.jpg" alt="Student 14">
+
+            <div class="student-info">
+                <h3>Chaitanya Verma</h3>
+                <p><b>Qualification:</b> BA</p>
+                <p><b>Course:</b> RS-CIT</p>
+                <p><b>Skills:</b> MS Word, PowerPoint</p>
+                <p><b>Learning Experience:</b> Very Good</p>
+            </div>
+
+            <div class="feedback">
+                <h4>Student Feedback</h4>
+                <p>
+                    I got a great learning experience here.
+                    Teachers explain every topic with simple
+                    examples and practical work.
+                </p>
+            </div>
+        </div>
+
+        <!-- Student 15 -->
+
+        <div class="student-card">
+            <img src="./image/princi.jpg" alt="Student 15">
+
+            <div class="student-info">
+                <h3>Princi</h3>
+                <p><b>Qualification:</b> BSC</p>
+                <p><b>Course:</b> RS-CIT</p>
+                <p><b>Skills:</b> MS Word, PowerPoint</p>
+                <p><b>Learning Experience:</b> Very Good</p>
+            </div>
+
+            <div class="feedback">
+                <h4>Student Feedback</h4>
+                <p>
+                    The center provides good education and
+                    practical training. I have learned many
+                    new things here.
+                </p>
+            </div>
+        </div>
+
+        <!-- Student 16 -->
+
+        <div class="student-card">
+            <img src="./image/sitanshu.jpg" alt="Student 16">
+
+            <div class="student-info">
+                <h3>Sitanshu Faujdar</h3>
+                <p><b>Qualification:</b> BA</p>
+                <p><b>Course:</b> RS-CIT, CCC</p>
+                <p><b>Skills:</b> MS Word, PowerPoint</p>
+                <p><b>Learning Experience:</b> Very Good</p>
+            </div>
+
+            <div class="feedback">
+                <h4>Student Feedback</h4>
+                <p>
+                    The center provides good education and
+                    practical training. I have learned many
+                    new things here.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+
+    <footer>
+        <p>© 2026 Aptech Center | All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>

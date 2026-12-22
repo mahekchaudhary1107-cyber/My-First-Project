@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aptech Center - Registration</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f0f4f8;
+            padding-top: 90px;
+        }
+
+        /* Fixed Navbar CSS */
+
+        nav {
+            background-color: #123c69;
+            color: white;
+            padding: 20px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav ul li a:hover {
+            color: #ffcc00;
+        }
+
+        /* Registration Form */
+
+        .container {
+            max-width: 750px;
+            width: 100%;
+            margin: 30px auto;
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #123c69;
+            margin-bottom: 10px;
+        }
+
+        .intro {
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            color: #123c69;
+            margin: 25px 0 15px;
+            border-bottom: 2px solid #ffcc00;
+            padding-bottom: 8px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        textarea {
+            height: 90px;
+            resize: vertical;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 25px;
+            background: #123c69;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ffcc00;
+            color: black;
+        }
+
+        /* Responsive CSS */
+
+        @media(max-width: 800px) {
+
+            body {
+                padding-top: 130px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                justify-content: center;
+                gap: 15px;
+            }
+
+        }
+
+        @media(max-width: 600px) {
+
+            body {
+                padding-top: 165px;
+            }
+
+            .container {
+                padding: 20px;
+                margin-top: 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo">
+            Aptech Center
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="center.html">Center</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="teachers.html">Teachers</a></li>
+            <li><a href="student.html">Student</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="registration.html">Registration</a></li>
+            
+        </ul>
+
+    </nav>
+
+    <!-- Registration Form -->
+
+    <div class="container">
+
+        <h1>Aptech Center</h1>
+
+        <p class="intro">
+            Student Admission Registration Form
+        </p>
+
+        <form id="admissionForm">
+
+            <h2>Personal Information</h2>
+
+            <label>Student Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Father's Name</label>
+            <input type="text" placeholder="Enter father's name" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Date of Birth</label>
+            <input type="date" required>
+
+            <label>Gender</label>
+            <select required>
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+
+            <label>Full Address</label>
+            <textarea placeholder="Enter your address" required></textarea>
+
+            <h2>Educational Information</h2>
+
+            <label>Qualification</label>
+            <select required>
+                <option value="">Select Qualification</option>
+                <option>10th Pass</option>
+                <option>12th Pass</option>
+                <option>Graduate</option>
+                <option>Post Graduate</option>
+                <option>Other</option>
+            </select>
+
+            <label>School / College Name</label>
+            <input type="text" placeholder="Enter school or college name">
+
+            <h2>Course Information</h2>
+
+            <label>Select Your Course</label>
+            <select required>
+                <option value="">Choose Your Course</option>
+                <option>Basic Computer</option>
+                <option>DCA</option>
+                <option>ADCA</option>
+                <option>Tally Prime</option>
+                <option>MS Office</option>
+                <option>Web Designing</option>
+                <option>Web Development</option>
+                <option>HTML & CSS</option>
+                <option>JavaScript</option>
+                <option>Python Programming</option>
+                <option>Java Programming</option>
+                <option>Graphic Designing</option>
+                <option>Digital Marketing</option>
+                <option>Data Entry</option>
+                <option>Others</option>
+            </select>
+
+            <label>Admission Type</label>
+            <select required>
+                <option value="">Select Admission Type</option>
+                <option>Online</option>
+                <option>Offline</option>
+            </select>
+
+            <label>Preferred Batch</label>
+            <select required>
+                <option value="">Select Batch</option>
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+            </select>
+
+            <label>Why do you want to join this course?</label>
+            <textarea placeholder="Write your reason"></textarea>
+
+            <button type="submit">
+                Submit Registration
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script>
+
+        document.getElementById("admissionForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            alert("Registration Submitted Successfully!");
+
+            this.reset();
+
+        });
+
+    </script>
+
+</body>
+</html>

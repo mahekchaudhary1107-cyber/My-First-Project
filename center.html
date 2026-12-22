@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aptech Center</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f0f4f8;
+            padding-top: 75px;
+        }
+
+        /* Fixed Navbar */
+
+        nav {
+            background-color: #123c69;
+            color: white;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #ffcc00;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav ul li a:hover {
+            color: #ffcc00;
+        }
+
+        /* Heading */
+
+        .heading {
+            text-align: center;
+            padding: 45px 20px;
+            background: linear-gradient(135deg, #123c69, #2563eb);
+            color: white;
+        }
+
+        .heading h1 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .heading p {
+            font-size: 17px;
+        }
+
+        /* About Center */
+
+        .about-center {
+            text-align: center;
+            padding: 40px 10%;
+        }
+
+        .about-center h2 {
+            color: #123c69;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .about-center p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #444;
+            text-align: justify;
+        }
+
+        /* Gallery */
+
+        .gallery-heading {
+            text-align: center;
+            color: #123c69;
+            margin: 20px 0;
+            font-size: 28px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            padding: 20px 7% 50px;
+        }
+
+        .photo {
+            background-color: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        .photo:hover {
+            transform: translateY(-8px);
+        }
+
+        .photo img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .photo h3 {
+            text-align: center;
+            padding: 15px;
+            color: #123c69;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #123c69;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive Design */
+
+        @media(max-width: 768px) {
+
+            body {
+                padding-top: 125px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px 10px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav ul li a {
+                font-size: 13px;
+            }
+
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        @media(max-width: 500px) {
+
+            body {
+                padding-top: 155px;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .heading h1 {
+                font-size: 28px;
+            }
+
+            .about-center {
+                padding: 30px 6%;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo">
+            Aptech Center
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="center.html">Center</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="teachers.html">Teachers</a></li>
+            <li><a href="student.html">Students</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="registration.html">Registration</a></li>
+            
+        </ul>
+
+    </nav>
+
+    <!-- Heading -->
+
+    <section class="heading">
+
+        <h1>Welcome To Our Center</h1>
+
+        <p>Explore Our Center, Classrooms and Computer Labs</p>
+
+    </section>
+
+    <!-- About Center -->
+
+    <section class="about-center">
+
+        <h2>About Our Center</h2>
+
+        <p>
+            Our center provides a friendly and modern learning
+            environment for students. We provide quality education,
+            computer training and practical knowledge.
+            Our aim is to improve students' knowledge and skills
+            for a better future.
+        </p>
+
+        <br><br>
+
+        <p>
+            Aptech Center is a place where education meets skills
+            and opportunities. Our main aim is to provide students
+            with quality education, practical knowledge and the
+            skills they need to build a successful future.
+
+            We believe that every student has special abilities.
+            With proper guidance, regular practice and a positive
+            learning environment, every student can improve their
+            knowledge and achieve their goals.
+
+            <br><br>
+
+            <strong>Why Choose Aptech Center?</strong>
+
+            <br><br>
+
+            <strong>Quality Education:</strong>
+            We focus on easy and effective learning methods.
+
+            <br><br>
+
+            <strong>Computer Education:</strong>
+            Students get opportunities to learn computer skills
+            and technology.
+
+            <br><br>
+
+            <strong>Practical Knowledge:</strong>
+            We believe in learning by doing, not just reading books.
+
+            <br><br>
+
+            <strong>Skill Development:</strong>
+            We encourage communication, confidence, creativity
+            and personality development.
+
+            <br><br>
+
+            <strong>Friendly Environment:</strong>
+            We provide a positive and supportive atmosphere
+            for learning.
+
+            <br><br>
+
+            <strong>Career Guidance:</strong>
+            We encourage students to develop skills that can
+            help them in their future careers.
+
+            <br><br>
+
+            <strong>Our Vision</strong>
+
+            <br><br>
+
+            Our vision is to make every student educated,
+            confident, independent and skilled. We want to help
+            students discover their abilities and move towards
+            a brighter future.
+
+            <br><br>
+
+            <strong>
+                At Aptech Center, we don't just teach computers;
+                we build skills, confidence and opportunities
+                for tomorrow!
+            </strong>
+
+            <br><br>
+
+            <strong>Learn Today, Lead Tomorrow!</strong>
+
+        </p>
+
+    </section>
+
+    
+
+    <h2 class="gallery-heading">Our Center Gallery</h2>
+
+    <div class="gallery">
+
+        <div class="photo">
+            <img src="./image/new center.jpeg" alt="Center Building">
+            <h3>Our Center Building</h3>
+        </div>
+
+        <div class="photo">
+            <img src="./image/aptech3.jpeg" alt="Classroom">
+            <h3>Our Classroom</h3>
+        </div>
+
+        <div class="photo">
+            <img src="./image/aptech.jpg" alt="Computer Lab">
+            <h3>Computer Lab</h3>
+        </div>
+
+        <div class="photo">
+            <img src="./image/group.jpeg" alt="Students">
+            <h3>Our Students</h3>
+        </div>
+
+        <div class="photo">
+            <img src="./image/aptech2.jpeg" alt="Office">
+            <h3>Office</h3>
+        </div>
+
+        <div class="photo">
+            <img src="./image/aptech5.jpeg" alt="Waiting Area">
+            <h3>Waiting Area</h3>
+        </div>
+
+    </div>
+
+   
+
+    <footer>
+
+        <p>© 2026 Aptech Center | All Rights Reserved</p>
+
+    </footer>
+
+</body>
+</html>

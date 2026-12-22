@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Courses - Aptech Center</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f0f4f8;
+            padding-top: 75px;
+        }
+
+        /* Fixed Navbar */
+
+        nav {
+            background-color: #123c69;
+            color: white;
+            padding: 20px 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav ul li a:hover {
+            color: #ffcc00;
+        }
+
+        /* Heading */
+
+        .heading {
+            text-align: center;
+            padding: 45px 20px 30px;
+        }
+
+        .heading h1 {
+            color: #123c69;
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .heading p {
+            color: #555;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        /* Course Table */
+
+        .course-container {
+            width: 90%;
+            margin: 20px auto 50px;
+            overflow-x: auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 750px;
+        }
+
+        th {
+            background-color: #123c69;
+            color: white;
+            padding: 18px 15px;
+            font-size: 17px;
+            text-align: center;
+        }
+
+        td {
+            padding: 16px 15px;
+            text-align: left;
+            color: #222;
+            font-size: 15px;
+            border-bottom: 1px solid #ddd;
+            line-height: 1.6;
+        }
+
+        td:first-child,
+        td:nth-child(3) {
+            text-align: center;
+            font-weight: bold;
+        }
+
+        tr:nth-child(even) {
+            background-color: #edf3fa;
+        }
+
+        tr:hover {
+            background-color: #dce9f7;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #123c69;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 30px;
+            line-height: 1.8;
+        }
+
+        /* Responsive */
+
+        @media(max-width: 800px) {
+
+            body {
+                padding-top: 125px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                justify-content: center;
+                gap: 15px;
+            }
+        }
+
+        @media(max-width: 600px) {
+
+            body {
+                padding-top: 155px;
+            }
+
+            .heading h1 {
+                font-size: 30px;
+            }
+
+            .course-container {
+                width: 95%;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo">
+            Aptech Center
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="center.html">Center</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="teachers.html">Teachers</a></li>
+           
+            <li><a href="student.html">Students</a></li>
+             <li><a href="courses.html">Courses</a></li>
+            <li><a href="registration.html">Registration</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- Heading -->
+
+    <div class="heading">
+
+        <h1>Our Courses</h1>
+
+        <p>
+            Explore our professional computer courses.
+            Learn new skills and build a successful career
+            with Aptech Center.
+        </p>
+
+    </div>
+
+    <!-- Course Table -->
+
+    <div class="course-container">
+
+        <table>
+
+            <tr>
+                <th>S.No.</th>
+                <th>Course Name</th>
+                <th>Duration (in Month)</th>
+                <th>Exit / Job Profile</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>RS-CIT, CCC, DCA, Adv. Excel</td>
+                <td>3</td>
+                <td>Computer Operator</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>
+                    Coding in C, C++, Java, .NET, PHP,
+                    Python, C#, ASP.Net, Java Script,
+                    React JS, Express, SQL, MySQL,
+                    DSA & MongoDB
+                </td>
+                <td>2-6</td>
+                <td>Basic Programmer</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>RS-CFA / Tally Prime 9.0</td>
+                <td>3</td>
+                <td>Accounts Executive</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Computerized Financial A/C with GST & Excel</td>
+                <td>6</td>
+                <td>Tally Professional, Accounts Executive</td>
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td>Smart Pro Accounting with GST + Internship*</td>
+                <td>12</td>
+                <td>
+                    Tally Professional, Accounts Executive /
+                    Accounts Officer
+                </td>
+            </tr>
+
+            <tr>
+                <td>6</td>
+                <td>Digital Marketing with AI</td>
+                <td>3-6</td>
+                <td>Digital Marketing Professional</td>
+            </tr>
+
+            <tr>
+                <td>7</td>
+                <td>Android App Development</td>
+                <td>12</td>
+                <td>Mobile App Developer</td>
+            </tr>
+
+            <tr>
+                <td>8</td>
+                <td>
+                    Web Designing (Photoshop, Coreldraw,
+                    Flash, Dreamweaver & Page Maker)
+                </td>
+                <td>12</td>
+                <td>Web Designer</td>
+            </tr>
+
+            <tr>
+                <td>9</td>
+                <td>
+                    Web Development in PHP
+                    (HTML, CSS, JavaScript, PHP & MySQL)
+                </td>
+                <td>12</td>
+                <td>Web Developer</td>
+            </tr>
+
+            <tr>
+                <td>10</td>
+                <td>
+                    Web Development in Python
+                    (HTML, CSS, JavaScript, Python,
+                    Flask/Django & MySQL)
+                </td>
+                <td>12</td>
+                <td>Web Developer</td>
+            </tr>
+
+            <tr>
+                <td>11</td>
+                <td>Full Stack Development (MERN)</td>
+                <td>12</td>
+                <td>Full Stack Web Developer</td>
+            </tr>
+
+            <tr>
+                <td>12</td>
+                <td>MIS, MIS Advance</td>
+                <td>6-12</td>
+                <td>MIS Executive</td>
+            </tr>
+
+            <tr>
+                <td>13</td>
+                <td>O Level & A Level</td>
+                <td>12-24</td>
+                <td>Programmer</td>
+            </tr>
+
+            <tr>
+                <td>14</td>
+                <td>Diploma in Software Engineering</td>
+                <td>12</td>
+                <td>Software Engineer</td>
+            </tr>
+
+            <tr>
+                <td>15</td>
+                <td>
+                    ADCA (Advance Diploma in Computer Application)
+                </td>
+                <td>12</td>
+                <td>Programmer</td>
+            </tr>
+
+            <tr>
+                <td>16</td>
+                <td>Cyber Security & Ethical Hacking</td>
+                <td>6</td>
+                <td>Cyber Security Expert</td>
+            </tr>
+
+            <tr>
+                <td>17</td>
+                <td>Data Science with AI & Machine Learning</td>
+                <td>12</td>
+                <td>Data Scientist / Analyst</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 Aptech Center. All Rights Reserved.</p>
+
+        <p>Learn Today, Lead Tomorrow!</p>
+
+    </footer>
+
+</body>
+</html>

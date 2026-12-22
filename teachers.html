@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Teachers - Aptech Center</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f0f4f8;
+            padding-top: 75px;
+        }
+
+        /* Fixed Navbar */
+
+        nav {
+            background-color: #123c69;
+            color: white;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #ffcc00;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav ul li a:hover {
+            color: #ffcc00;
+        }
+
+        /* Heading */
+
+        .heading {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(135deg, #123c69, #2563eb);
+            color: white;
+        }
+
+        .heading h1 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .heading p {
+            font-size: 17px;
+        }
+
+        /* Teacher Container */
+
+        .teacher-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            padding: 50px 8%;
+        }
+
+        .teacher-card {
+            background: white;
+            display: flex;
+            gap: 20px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+            transition: 0.3s;
+        }
+
+        .teacher-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 8px 22px rgba(0,0,0,0.2);
+        }
+
+        .teacher-card img {
+            width: 150px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .teacher-info h2 {
+            color: #123c69;
+            margin-bottom: 12px;
+        }
+
+        .teacher-info p {
+            color: #222;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .teacher-info strong {
+            color: #123c69;
+        }
+
+        .feedback {
+            background: #eaf1fa;
+            padding: 12px;
+            margin-top: 15px;
+            border-left: 4px solid #123c69;
+            border-radius: 5px;
+            color: #222;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        /* Footer */
+
+        footer {
+            background: #123c69;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive Design */
+
+        @media(max-width: 900px) {
+
+            .teacher-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media(max-width: 600px) {
+
+            body {
+                padding-top: 125px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px 10px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav ul li a {
+                font-size: 13px;
+            }
+
+            .teacher-card {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .teacher-card img {
+                width: 180px;
+                height: 200px;
+            }
+
+            .heading h1 {
+                font-size: 28px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+        <div class="logo">Aptech Center</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="center.html">Center</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="teachers.html">Teachers</a></li>
+            <li><a href="student.html">Students</a></li>
+             <li><a href="courses.html">Courses</a></li>
+            <li><a href="registration.html">Registration</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+        </ul>
+    </nav>
+
+    <!-- Heading -->
+
+    <div class="heading">
+        <h1>Meet Our Expert Teachers</h1>
+        <p>Learn from experienced teachers and build your bright future.</p>
+    </div>
+
+    <!-- Teachers -->
+
+    <div class="teacher-container">
+
+        <!-- Teacher 1 -->
+
+        <div class="teacher-card">
+            <img src="./image/hement sir.jpeg" alt="Teacher 1">
+
+            <div class="teacher-info">
+                <h2>Mr. Hemendra Singh</h2>
+                <p><strong>Qualification:</strong> MCA</p>
+                <p><strong>Experience:</strong> 28 Years</p>
+                <p><strong>Skills:</strong> C, C++, JAVA, PYTHON</p>
+            </div>
+        </div>
+
+        <!-- Teacher 2 -->
+
+        <div class="teacher-card">
+            <img src="./image/ram..jpg" alt="Teacher 2">
+
+            <div class="teacher-info">
+                <h2>Mr. Ramswaroop</h2>
+                <p><strong>Qualification:</strong> ITI, COPA, BA</p>
+                <p><strong>Experience:</strong> 15 Years</p>
+                <p><strong>Skills:</strong> Basic Computer, Internet, MS Office</p>
+            </div>
+        </div>
+
+        <!-- Teacher 3 -->
+
+        <div class="teacher-card">
+            <img src="./image/mam.jpeg" alt="Teacher 3">
+
+            <div class="teacher-info">
+                <h2>Ms. Aarti Sharma</h2>
+                <p><strong>Qualification:</strong> BCA, MCA</p>
+                <p><strong>Experience:</strong> 12 Years</p>
+                <p><strong>Skills:</strong> Python, JAVASCRIPT</p>
+            </div>
+        </div>
+
+        <!-- Teacher 4 -->
+
+        <div class="teacher-card">
+            <img src="./image/Ashok sir.jpg" alt="Teacher 4">
+
+            <div class="teacher-info">
+                <h2>Mr. Ashok</h2>
+                <p><strong>Qualification:</strong> M.COM</p>
+                <p><strong>Experience:</strong> 25 Years</p>
+                <p><strong>Skills:</strong> Accountant, Financial Analyst</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+
+    <footer>
+        <p>© 2026 Aptech Center | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
